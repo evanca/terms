@@ -19,6 +19,14 @@ Stop sharing removes access to the locally served media and asks the TV to stop.
 
 If an item fails, try a short video or an ordinary photo, check free iPhone storage, and confirm any iCloud download can complete. If connection fails, check the TV's current IP address, Local Network access, and whether both devices are on the same network.
 
+## Family sharing
+
+One iPhone hosts the session and controls the TV. Other participants join with the host's invitation and contribute selected photos or videos. Keep invitations private and share only with people you trust. Everyone sees the shared queue and current item; adding media does not replace what is already playing.
+
+Keep the host app open. A contributor must remain connected while an item is prepared and transferred. A fully received copy can remain available on the host after its contributor leaves; an unfinished item becomes unavailable until the contributor reconnects. Ending the host session ends guest access. Invite participants again when starting a new session.
+
+The host's free or paid allowance applies to the whole queue, including contributions from guests. The 30 free items are shared across that queue, not granted separately to every participant.
+
 ## Subscription help
 
 Up to 30 combined photos and videos per selection are free. The optional monthly subscription allows larger selections, subject to storage and preparation limits. It has no trial. The app displays your App Store's current localized price before purchase.

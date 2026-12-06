@@ -8,9 +8,17 @@ The app uses Apple's Photos picker and accesses only the items you explicitly se
 
 The app prepares temporary copies on your iPhone for TV compatibility. Photo capture dates are read locally for chronological playback. Prepared JPEGs do not include the source photo's location metadata, and converted videos omit source metadata. Your originals in Photos are not modified or deleted.
 
-Your selected media is served directly from the iPhone to the chosen TV. We do not receive it, and it is not sent to RevenueCat or another app-operated cloud service. The app remembers your TV's local address and, when automatic discovery is available, its device identifier on your iPhone. Local Network permission is used to find and connect to compatible TVs.
+When you cast your own selection, media is served directly from your iPhone to the chosen TV. In a family session, contributors send selected media to the host iPhone, which serves it to that TV. We do not receive this media, and it is not sent to RevenueCat or an app-operated cloud service. The app remembers your TV's local address and device identifier on your iPhone. Local Network permission is used for TV connections and family sharing.
 
 Older TVs use unencrypted local HTTP. Use a trusted home network. The local server restricts access to the selected TV's address and the currently published media URL, but it does not make an untrusted network safe. Stop sharing revokes local access and requests a playback stop; it cannot recall media already received by the TV or guarantee that its last image disappears.
+
+## Family sharing and TV pairing
+
+A family session shares your chosen display name, contributed item titles, queue status, and current playback with its participants. The host can order and remove queued items and control playback. Joining does not grant access to anyone's unselected Photos library.
+
+The host prepares or receives temporary media copies as needed. Guest-to-host transfers use an encrypted connection authenticated by the session invitation. The host-to-TV connection still has the local HTTP limitations described above. Share invitations only with people you trust: an invitation grants access to the shared session. A departing contributor cannot recall copies already received by the host or TV. Ready copies may remain available for the host to replay; unfinished items become unavailable when their source disconnects.
+
+If you authorize optional TV pairing, the app keeps its TV control credential in this device's Keychain. It is not synchronized through iCloud Keychain or sent to our servers. Pairing enables the app to check the TV's current activity and attempt to restore the previous app or input when you finish. The TV can require on-screen approval, and restoration is not guaranteed.
 
 ## Subscriptions
 
@@ -20,7 +28,7 @@ We do not receive your payment card or bank details. RevenueCat's processing is 
 
 ## Storage and your choices
 
-Clear selection or replace your selection to remove the app's obsolete temporary media copies. Abandoned copies are removed when the app next starts. Stopping sharing can retain the current selection on the iPhone for replay. Uninstalling removes app-local files and preferences; it does not cancel an Apple subscription or delete Apple's or RevenueCat's transaction records.
+Clear selection or replace your selection to remove the app's obsolete temporary media copies. Abandoned copies are removed when the app next starts. Stopping sharing can retain the current selection on the iPhone for replay. Uninstalling removes app-local files and preferences; it does not cancel an Apple subscription or delete Apple's or RevenueCat's transaction records. TV pairing credentials are stored separately in Keychain and may remain after uninstalling. You can also revoke the app's authorization through your TV's connection settings, where supported.
 
 Purchase records are retained by Apple and RevenueCat under their policies and applicable record-keeping requirements. We do not promise that uninstalling or clearing a selection erases those records. You can manage or cancel a subscription in your Apple Account's subscription settings.
 
